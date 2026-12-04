@@ -12,16 +12,16 @@ This codebase is constantly under review.  If you have any feedback or questions
 ## What's here
 
 The SDK ships as **three tiers**, each in a **PlatformIO** and an **Arduino IDE**
-flavor. Clone one and start writing your own code — every repo is complete and
+flavor. Download one and start writing your own code — every repo is complete and
 self-contained.
 
 | | PlatformIO | Arduino IDE |
 |---|---|---|
-| **Minimalist** — DeviceID, WiFi, and MQTT | [`Minimalist-PlatformIO`](https://github.com/OhioIoT-Firmware/Minimalist-PlatformIO) | [`Minimalist-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Minimalist-ArduinoIDE) |
-| **Scaler** — adds Monitoring and Messages | [`Scaler-PlatformIO`](https://github.com/OhioIoT-Firmware/Scaler-PlatformIO) | [`Scaler-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Scaler-ArduinoIDE) |
-| **Champion** — adds Provisioning, OTA, and Settings | [`Champion-PlatformIO`](https://github.com/OhioIoT-Firmware/Champion-PlatformIO) | [`Champion-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Champion-ArduinoIDE) |
+| **Minimalist** — WiFi, MQTT, Device ID, and Certificates | [`Minimalist-PlatformIO`](https://github.com/OhioIoT-Firmware/Minimalist-PlatformIO) | [`Minimalist-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Minimalist-ArduinoIDE) |
+| **Scaler** — adds Monitoring, Commands, and OTA | [`Scaler-PlatformIO`](https://github.com/OhioIoT-Firmware/Scaler-PlatformIO) | [`Scaler-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Scaler-ArduinoIDE) |
+| **Champion** — adds Provisioning, Settings, and Power Modes | [`Champion-PlatformIO`](https://github.com/OhioIoT-Firmware/Champion-PlatformIO) | [`Champion-ArduinoIDE`](https://github.com/OhioIoT-Firmware/Champion-ArduinoIDE) |
 
-Start with the **Minimalist** to establish basic MQTT connectivity.  Then move to the downstream libraries to add in more features.
+Start with the **Minimalist** to establish basic MQTT connectivity.  Then move up to the Scaler and then the Champion as you need more features.
 
 
 
